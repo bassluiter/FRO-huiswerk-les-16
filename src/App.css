@@ -1,1 +1,62 @@
-/*Schrijf hier jouw eigen CSS!*/
+
+body {
+    background-color: #FFCB05;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.logo-wrapper {
+    max-width: 500px;
+    margin: 20px 10px 0 10px;
+}
+.logo {
+    width: 100%;
+}
+.page-number {
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.card-backside-wrapper {
+    width: 200px;
+}
+.card-backside {
+    width: 100%;
+}
+
+
+.card-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin: 10px 0;
+}
+.button-wrapper button {
+    background-color: #3C5AA6 ;
+    width: 100px;
+    border-radius: 0;
+    border: 2px solid darkblue;
+}
+
+
+@media (max-width: 600px) {
+    .btn-none {
+        display: none;
+    }
+}
